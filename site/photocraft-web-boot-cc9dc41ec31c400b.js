@@ -65,7 +65,7 @@ function __wbg_get_imports() {
             const ret = arg0.createElement(getStringFromWasm0(arg1, arg2));
             return ret;
         }, arguments); },
-        __wbg_default_c53b2fb5b0c55775: function() { return handleError(function (arg0) {
+        __wbg_default_bb6e176bafb00ed8: function() { return handleError(function (arg0) {
             const ret = _default(arg0);
             return ret;
         }, arguments); },
@@ -178,14 +178,14 @@ function __wbg_get_imports() {
                 state0.a = 0;
             }
         },
+        __wbg_new_ca9835bfb94fea86: function() { return handleError(function (arg0, arg1) {
+            const ret = new DecompressionStream(getStringFromWasm0(arg0, arg1));
+            return ret;
+        }, arguments); },
         __wbg_new_cd4348290afae586: function() {
             const ret = new Object();
             return ret;
         },
-        __wbg_new_e7497a7eb1d8c7bf: function() { return handleError(function (arg0, arg1) {
-            const ret = new DecompressionStream(getStringFromWasm0(arg0, arg1));
-            return ret;
-        }, arguments); },
         __wbg_new_from_slice_b8daf545a41c6aa0: function(arg0, arg1) {
             const ret = new Uint8Array(getArrayU8FromWasm0(arg0, arg1));
             return ret;
@@ -224,7 +224,7 @@ function __wbg_get_imports() {
             const ret = arg0.read();
             return ret;
         },
-        __wbg_readable_b3c1b10fbbc76bc0: function(arg0) {
+        __wbg_readable_2c55f96e732e2791: function(arg0) {
             const ret = arg0.readable;
             return ret;
         },
@@ -310,11 +310,11 @@ function __wbg_get_imports() {
             const ret = arg0.then(arg1);
             return ret;
         },
-        __wbg_writable_9e4740dc4a808f89: function(arg0) {
+        __wbg_writable_4295a1d3ba997dd9: function(arg0) {
             const ret = arg0.writable;
             return ret;
         },
-        __wbg_writable_e06d0f1a16386c8e: function(arg0) {
+        __wbg_writable_9e4740dc4a808f89: function(arg0) {
             const ret = arg0.writable;
             return ret;
         },
